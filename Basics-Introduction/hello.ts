@@ -8,7 +8,7 @@ console.log("Hello TypeScript!");
 
 // Compile it
 
-// tsc hello.ts
+// tsc hello.ts  OR just tsc
 
 // This generates
 
