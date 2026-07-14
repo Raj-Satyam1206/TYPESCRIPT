@@ -21,17 +21,21 @@ TypeScript finds many mistakes before the program runs.
 
 Example:
 
-JavaScript
+```js
+JavaScript;
 
 let age = 25;
 age = "Twenty Five";
+```
 
 JavaScript allows this.
 
-TypeScript
+```ts
+TypeScript;
 
 let age: number = 25;
 age = "Twenty Five";
+```
 
 TypeScript immediately reports an error.
 
@@ -43,6 +47,7 @@ TypeScript is NOT understood directly by browsers or Node.js.
 
 It must first be converted (compiled) into JavaScript.
 
+```
 .ts
 │
 ▼
@@ -53,6 +58,7 @@ TypeScript Compiler (tsc)
 │
 ▼
 Browser / Node.js
+```
 
 ---
 
