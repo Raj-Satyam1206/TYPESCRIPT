@@ -8,4 +8,4 @@ console.log(city);
 
 //You can also use template literals.
 
-let message: string = `Hello, ${name}`;
+let message: string = `Hello, ${firstName}`;
